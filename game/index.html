@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Garden — a cozy gardening game</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%234a7c2f'/%3E%3Ccircle cx='16' cy='13' r='6' fill='%23ff5c8a'/%3E%3Cpath d='M16 19v7' stroke='%237ec850' stroke-width='3'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e4a22;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  #garden {
+    width: 1280px;
+    height: 720px;
+    max-width: 100vw;
+    max-height: 100vh;
+    display: block;
+    background: #bfe8a8;
+    cursor: pointer;
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.45);
+  }
+  noscript p {
+    color: #fff8e7;
+    text-align: center;
+    font-size: 18px;
+  }
+</style>
+</head>
+<body>
+<canvas id="garden" width="1280" height="720" aria-label="Sunpatch Garden game board"></canvas>
+<noscript><p>Sunpatch Garden needs JavaScript to grow.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
